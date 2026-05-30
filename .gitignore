@@ -1,0 +1,7 @@
+.env
+config.php
+google_oauth_config.php
+*.log
+.DS_Store
+node_modules/
+vendor/
